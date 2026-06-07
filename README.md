@@ -336,3 +336,5 @@ This project is provided as-is for educational and business analysis purposes.
 ---
 
 **Note**: This framework is designed to be easily maintained and extended for ongoing business intelligence needs. The modular architecture ensures that updates to data sources or metric calculations can be made without affecting the overall analysis structure.
+
+To run the dashboard.py     --->  (venv) PS C:\AI_Projects\ecommerce_data_analysis> streamlit run dashboard.py
